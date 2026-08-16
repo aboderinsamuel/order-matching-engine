@@ -1,0 +1,10 @@
+# CLion / CMake build output
+cmake-build-*/
+/build/
+/.idea/
+
+# MSVC intermediates
+*.obj
+*.exe
+*.pdb
+*.ilk
